@@ -1,0 +1,18 @@
+# Środowiska Pythona i pliki tymczasowe
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Lokalne ustawienia i sekrety
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Wyniki generowane przez zadania
+zadanie_*_wykres.png
+zadanie_20_eda_*.png
+zadanie_20_diagnostyka.png
